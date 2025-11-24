@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/farns/CGProject/build",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\Insiders\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\farns\\CGProject\\external\\include /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MDd /FoCMakeFiles\\SolarSystemCG.dir\\main.cpp.obj /FdCMakeFiles\\SolarSystemCG.dir\\ /FS -c C:\\Users\\farns\\CGProject\\main.cpp",
+  "file": "C:/Users/farns/CGProject/main.cpp",
+  "output": "C:/Users/farns/CGProject/build/CMakeFiles/SolarSystemCG.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/farns/CGProject/build",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\Insiders\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -IC:\\Users\\farns\\CGProject\\external\\include /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd /FoCMakeFiles\\SolarSystemCG.dir\\glad.c.obj /FdCMakeFiles\\SolarSystemCG.dir\\ /FS -c C:\\Users\\farns\\CGProject\\glad.c",
+  "file": "C:/Users/farns/CGProject/glad.c",
+  "output": "C:/Users/farns/CGProject/build/CMakeFiles/SolarSystemCG.dir/glad.c.obj"
+}
+]

@@ -1,0 +1,3 @@
+C:/Users/farns/CGProject/build/CMakeFiles/SolarSystemCG.dir
+C:/Users/farns/CGProject/build/CMakeFiles/edit_cache.dir
+C:/Users/farns/CGProject/build/CMakeFiles/rebuild_cache.dir
