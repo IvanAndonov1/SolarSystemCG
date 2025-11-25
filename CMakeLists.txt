@@ -8,11 +8,14 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 add_executable(SolarSystemCG
     main.cpp
     glad.c
+    Texture.cpp
+    Simulation.cpp
 )
 
-# Where to find headers (GLFW, glad, KHR)
+# Where to find headers (GLFW, glad, GLM + нашите .h)
 target_include_directories(SolarSystemCG PRIVATE
     ${CMAKE_SOURCE_DIR}/external/include
+    ${CMAKE_SOURCE_DIR}
 )
 
 # For MSVC (Visual Studio toolset)

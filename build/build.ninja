@@ -52,7 +52,7 @@ build cmake_object_order_depends_target_SolarSystemCG: phony || .
 build CMakeFiles\SolarSystemCG.dir\main.cpp.obj: CXX_COMPILER__SolarSystemCG_unscanned_Debug C$:\Users\farns\CGProject\main.cpp || cmake_object_order_depends_target_SolarSystemCG
   CONFIG = Debug
   FLAGS = /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MDd
-  INCLUDES = -IC:\Users\farns\CGProject\external\include
+  INCLUDES = -IC:\Users\farns\CGProject\external\include -IC:\Users\farns\CGProject
   OBJECT_DIR = CMakeFiles\SolarSystemCG.dir
   OBJECT_FILE_DIR = CMakeFiles\SolarSystemCG.dir
   TARGET_COMPILE_PDB = CMakeFiles\SolarSystemCG.dir\
@@ -61,7 +61,25 @@ build CMakeFiles\SolarSystemCG.dir\main.cpp.obj: CXX_COMPILER__SolarSystemCG_uns
 build CMakeFiles\SolarSystemCG.dir\glad.c.obj: C_COMPILER__SolarSystemCG_unscanned_Debug C$:\Users\farns\CGProject\glad.c || cmake_object_order_depends_target_SolarSystemCG
   CONFIG = Debug
   FLAGS = /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd
-  INCLUDES = -IC:\Users\farns\CGProject\external\include
+  INCLUDES = -IC:\Users\farns\CGProject\external\include -IC:\Users\farns\CGProject
+  OBJECT_DIR = CMakeFiles\SolarSystemCG.dir
+  OBJECT_FILE_DIR = CMakeFiles\SolarSystemCG.dir
+  TARGET_COMPILE_PDB = CMakeFiles\SolarSystemCG.dir\
+  TARGET_PDB = SolarSystemCG.pdb
+
+build CMakeFiles\SolarSystemCG.dir\Texture.cpp.obj: CXX_COMPILER__SolarSystemCG_unscanned_Debug C$:\Users\farns\CGProject\Texture.cpp || cmake_object_order_depends_target_SolarSystemCG
+  CONFIG = Debug
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MDd
+  INCLUDES = -IC:\Users\farns\CGProject\external\include -IC:\Users\farns\CGProject
+  OBJECT_DIR = CMakeFiles\SolarSystemCG.dir
+  OBJECT_FILE_DIR = CMakeFiles\SolarSystemCG.dir
+  TARGET_COMPILE_PDB = CMakeFiles\SolarSystemCG.dir\
+  TARGET_PDB = SolarSystemCG.pdb
+
+build CMakeFiles\SolarSystemCG.dir\Simulation.cpp.obj: CXX_COMPILER__SolarSystemCG_unscanned_Debug C$:\Users\farns\CGProject\Simulation.cpp || cmake_object_order_depends_target_SolarSystemCG
+  CONFIG = Debug
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MDd
+  INCLUDES = -IC:\Users\farns\CGProject\external\include -IC:\Users\farns\CGProject
   OBJECT_DIR = CMakeFiles\SolarSystemCG.dir
   OBJECT_FILE_DIR = CMakeFiles\SolarSystemCG.dir
   TARGET_COMPILE_PDB = CMakeFiles\SolarSystemCG.dir\
@@ -75,7 +93,7 @@ build CMakeFiles\SolarSystemCG.dir\glad.c.obj: C_COMPILER__SolarSystemCG_unscann
 #############################################
 # Link the executable SolarSystemCG.exe
 
-build SolarSystemCG.exe: CXX_EXECUTABLE_LINKER__SolarSystemCG_Debug CMakeFiles\SolarSystemCG.dir\main.cpp.obj CMakeFiles\SolarSystemCG.dir\glad.c.obj
+build SolarSystemCG.exe: CXX_EXECUTABLE_LINKER__SolarSystemCG_Debug CMakeFiles\SolarSystemCG.dir\main.cpp.obj CMakeFiles\SolarSystemCG.dir\glad.c.obj CMakeFiles\SolarSystemCG.dir\Texture.cpp.obj CMakeFiles\SolarSystemCG.dir\Simulation.cpp.obj
   CONFIG = Debug
   FLAGS = /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -MDd
   LINK_FLAGS = /machine:x64 /debug /INCREMENTAL /subsystem:console
